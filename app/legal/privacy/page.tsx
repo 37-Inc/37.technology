@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <Prose title="Privacy Policy" intro="Effective date: October 23, 2026">
+    <Prose title="Privacy Policy" intro="Effective date: December 7, 2026">
       <p>
         Thirty Seven, Inc. keeps data collection intentionally minimal. This
         policy explains what we collect, how we use it, and your choices. It is
@@ -204,6 +204,35 @@ export default function PrivacyPage() {
       <p>
         Fax It transmits documents on your behalf, so it necessarily processes
         more data than our other apps.
+      </p>
+      <h3>The Fax It website</h3>
+      <p>
+        The thefaxitapp.com website uses PostHog and Google Analytics 4 to
+        understand visits, site interactions, and clicks to our App Store
+        listing. Analytics event collection is configured to wait until you
+        accept or decline in the cookie banner. The PostHog script may load
+        before you make that choice. We store your choice in your browser&apos;s
+        local storage, including when you decline.
+      </p>
+      <p>
+        If you accept, both services may use analytics cookies and receive page
+        addresses and titles, referring sites, IP address and approximate
+        location, browser and device information, page language, link and button
+        interactions, and page performance measurements. If you decline, Google
+        Analytics is not loaded for that visit, or further collection is
+        disabled if it was already loaded. PostHog still measures page views
+        and interactions in its cookieless mode, without analytics cookies.
+        Cookieless measurement may still process IP address and browser
+        information to produce aggregate counts.
+        Declining cookies is therefore not a complete opt-out of analytics.
+      </p>
+      <p>
+        The website script removes fragments and query parameters from page
+        and referrer URLs before sending them, except for utm campaign tags.
+        PostHog session recording is disabled. Google Analytics advertising
+        storage, ad personalization, and Google signals are disabled. You can
+        review or change your choice at any time using &ldquo;Cookie
+        settings&rdquo; in the site footer.
       </p>
       <h3>Outbound fax data</h3>
       <p>
@@ -526,14 +555,15 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Google Analytics</strong> — website traffic measurement on
-          37.technology and stitchitapp.com.{" "}
+          37.technology, stitchitapp.com, and thefaxitapp.com.{" "}
           <a href="https://policies.google.com/privacy">
             policies.google.com/privacy
           </a>
         </li>
         <li>
           <strong>PostHog, Inc.</strong> — privacy-limited website traffic and
-          interaction measurement on 37.technology and stitchitapp.com, and the
+          interaction measurement on 37.technology, stitchitapp.com, and
+          thefaxitapp.com, and the
           limited anonymous HowHigh product events described above. Form contents, sensor data,
           coordinates, and session contents are never included. {" "}
           <a href="https://posthog.com/privacy">posthog.com/privacy</a>
