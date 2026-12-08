@@ -195,7 +195,7 @@ export const faxit: Project = {
     accentInk: "#174b9f",
   },
   tags: ["iOS", "iPadOS", "macOS", "Business", "Productivity"],
-  hero: "/assets/projects/faxit.jpg",
+  hero: "/assets/projects/faxit-icon.webp",
   heroMedia: {
     src: "/assets/projects/faxit/hero-platforms.webp",
     width: 960,
