@@ -7,11 +7,13 @@ import InvitationPage, { metadata } from "./page";
 vi.mock("next/navigation", () => ({ useSearchParams: () => new URLSearchParams() }));
 
 describe("static invitation page", () => {
+  const sharePath = "/assets/projects/faxit/invitation-share-v2.png";
+
   it("publishes generic query-free, noindex metadata", () => {
     expect(metadata.title).toEqual({ absolute: "A little credit. An easier fax." });
     expect(metadata.alternates?.canonical).toBe("https://37.technology/faxit/invite");
     expect(metadata.robots).toEqual({ index: false, follow: false });
-    const image = "https://37.technology/assets/projects/faxit/invitation-share.png";
+    const image = `https://37.technology${sharePath}`;
     expect(metadata.openGraph).toMatchObject({
       url: "https://37.technology/faxit/invite",
       images: [{ url: image, width: 1200, height: 630 }],
@@ -21,7 +23,7 @@ describe("static invitation page", () => {
   });
 
   it("uses a real static PNG with the required dimensions", () => {
-    const png = readFileSync("public/assets/projects/faxit/invitation-share.png");
+    const png = readFileSync(`public${sharePath}`);
     expect(png.subarray(1, 4).toString()).toBe("PNG");
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1200, 630]);
   });
