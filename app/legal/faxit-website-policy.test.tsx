@@ -45,6 +45,6 @@ describe("Fax It website analytics disclosures", () => {
     expect(company).not.toContain("thefaxitapp.com");
     const providers = privacy.slice(privacy.indexOf("<h2>Service Providers</h2>"));
     expect(providers.match(/thefaxitapp\.com/g)).toHaveLength(2);
-    expect(privacy).toContain("Effective date: December 7, 2026");
+    expect(privacy).toContain("Effective date: December 8, 2026");
   });
 });
