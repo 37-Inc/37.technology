@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <Prose title="Privacy Policy" intro="Effective date: December 7, 2026">
+    <Prose title="Privacy Policy" intro="Effective date: December 8, 2026">
       <p>
         Thirty Seven, Inc. keeps data collection intentionally minimal. This
         policy explains what we collect, how we use it, and your choices. It is
@@ -90,10 +90,11 @@ export default function PrivacyPage() {
       <h2>Our Apps — General Practices</h2>
       <h3>On-device processing</h3>
       <p>
-        Stitch It, ReShoot, and HowHigh process your content — screenshots,
-        video, sensor readings — entirely on your device. The images you
-        stitch, the footage you reframe, and the altitude you measure are not
-        uploaded to us.
+        Stitch It processes your images and recordings on your device.
+        Editing and exporting never send them to us. You can choose to send
+        media in a problem report, as described below.
+        ReShoot and HowHigh also process your content on your device. The
+        footage you reframe and the altitude you measure are not uploaded to us.
       </p>
       <h3>Accounts and diagnostics</h3>
       <p>
@@ -145,11 +146,17 @@ export default function PrivacyPage() {
 
       <h2>Stitch It</h2>
       <p>
-        Stitch It processes the images you import, arrange, crop, redact, and
-        export on your device. Its ad-supported iPhone, iPad, and Android
-        versions show banner or interstitial ads using the providers described
-        above. Stitch It Pro removes these ads. The native Mac app does not show
-        ads.
+        If Auto Stitch or Scrollshot has trouble, you can review the media
+        and choose whether to send a report. If you send one, we receive the
+        images and any comment, or the entire recording including audio.
+        Reports include error details and, if analytics is on, may include an ID
+        that links the report to related app events. We keep reports for up
+        to 30 days to diagnose problems and improve stitching.
+      </p>
+      <p>
+        The ad-supported iPhone, iPad, and Android versions show banner or
+        interstitial ads using the providers described above. Stitch It Pro
+        removes these ads. The native Mac app does not show ads.
       </p>
       <p>
         The stitchitapp.com website uses Google Analytics and PostHog for page
@@ -466,6 +473,10 @@ export default function PrivacyPage() {
         <li>
           <strong>Google LLC (Firebase / Google Cloud Platform)</strong> —
           cloud infrastructure for accounts, app data, and operational logs.
+        </li>
+        <li>
+          <strong>Slack</strong> — private team review of optional Stitch It
+          problem reports and their attachments.
         </li>
         <li>
           <strong>Google AdMob / User Messaging Platform</strong> — Stitch It
