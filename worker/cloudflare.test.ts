@@ -94,6 +94,8 @@ describe("Cloudflare routing", () => {
     ["privacy", "/legal/privacy/faxit", "/legal/privacy"],
     ["terms", "/legal/terms/faxit", "/legal/terms"],
     ["Goose Gifts", "/goose-gifts", "/stupid-gifts"],
+    ["ReShoot", "/ReShoot", "/reshoot"],
+    ["Reshoot", "/Reshoot", "/reshoot"],
   ])("retains the legacy %s alias in both environments", async (_name, source, destination) => {
     for (const mode of ["preview", "production"] as const) {
       for (const suffix of ["", "/"]) {

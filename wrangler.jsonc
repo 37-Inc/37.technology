@@ -14,6 +14,10 @@
     "not_found_handling": "404-page",
     "run_worker_first": [
       "/api/*",
+      "/ReShoot",
+      "/ReShoot/",
+      "/Reshoot",
+      "/Reshoot/",
       "/goose-gifts",
       "/goose-gifts/",
       "/legal/privacy/faxit",

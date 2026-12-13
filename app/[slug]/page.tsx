@@ -97,6 +97,13 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   const relatedArticle = project.newsSlug
     ? getNewsItemBySlug(project.newsSlug)
     : undefined;
+  const gallery = (
+    <ScreenshotStrip
+      name={project.name}
+      screenshots={project.screenshots}
+      featured={project.featuredScreenshots}
+    />
+  );
 
   return (
     <article style={themeVars} className="space-y-16">
@@ -107,12 +114,13 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       <div className="space-y-8">
         <Breadcrumbs current={project.name} />
         <LandingHero project={project} />
+        {project.featuredScreenshots ? gallery : null}
       </div>
 
       <ProblemSolution problem={project.problem} solution={project.solution} />
       <ProjectOptions options={project.options} />
       <FeatureGrid features={project.features} />
-      <ScreenshotStrip name={project.name} screenshots={project.screenshots} />
+      {!project.featuredScreenshots ? gallery : null}
       <ProjectSpotlight spotlight={project.spotlight} />
       <UseCaseList useCases={project.useCases} />
       <ComparisonTable name={project.name} comparison={project.comparison} />
