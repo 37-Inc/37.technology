@@ -7,6 +7,8 @@ export interface WorkerEnvironment extends ContactEnvironment {
 }
 
 const legacyRedirects: Record<string, string> = {
+  "/ReShoot": "/reshoot",
+  "/Reshoot": "/reshoot",
   "/goose-gifts": "/stupid-gifts",
   "/legal/privacy/faxit": "/legal/privacy",
   "/legal/terms/faxit": "/legal/terms",

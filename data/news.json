@@ -489,7 +489,10 @@
   {
     "slug": "reshoot-launch",
     "title": "ReShoot Lets You \"Re-Shoot\" Any Video Using Your Phone's Motion Sensors",
-    "summary": "New iOS app turns landscape footage into polished portrait content without desktop re-editing.",
+    "summary": "ReShoot lets you turn landscape footage into a vertical video by moving your iPhone or iPad as the clip plays.",
+    "seoTitle": "ReShoot Launch: Reframe Video With Your Phone’s Motion",
+    "seoDescription": "How ReShoot turns landscape footage into vertical video using motion or touch, with an update on how cropping 4K footage affects export resolution.",
+    "updatedAt": "2026-12-12T00:00:00.000Z",
     "kind": "press-release",
     "projectSlug": "reshoot",
     "publishedLabel": "February 2026",

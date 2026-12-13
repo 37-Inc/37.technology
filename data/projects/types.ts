@@ -112,6 +112,8 @@ export interface Project {
   proofPoints?: ProjectProofPoint[];
   /** Visible funding choices; upcoming options must not become shipped features in JSON-LD. */
   options?: ProjectOptions;
+  /** Show the screenshots directly below the hero instead of after the features. */
+  featuredScreenshots?: boolean;
   screenshots?: Screenshot[];
   /** Optional long-form capability callout */
   spotlight?: ProjectSpotlight;

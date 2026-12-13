@@ -1,10 +1,6 @@
 # ReShoot — Press Release
 
-**FOR IMMEDIATE RELEASE**
-
-## ReShoot Lets You "Re-Shoot" Any Video Using Your Phone's Motion Sensors
-
-*New iOS app turns landscape footage into polished portrait content without re-editing on desktop.*
+**Update, December 2026:** This announcement originally described exports as “up to 4K.” ReShoot can use 4K footage, but the output dimensions depend on the source and the crop. A vertical video made from a wide shot uses just part of that frame. ReShoot exports HEVC without enlarging the crop to a preset resolution. [See how ReShoot works today](/reshoot).
 
 **Los Angeles, February 2026** - Thirty Seven, Inc. announced the launch of ReShoot, a free iOS app that lets creators reframe existing videos and photos using iPhone motion sensors. Instead of static crops or desktop timelines, users move their phone to drive a virtual camera path and export social-ready framing.
 
@@ -14,17 +10,17 @@ Creators regularly have usable footage in the wrong orientation. Landscape clips
 
 ### How ReShoot Works
 
-1. Import any video or photo from your library.
+1. Import a video or photo from your library.
 2. Choose an output format: 9:16, 16:9, 1:1, 4:5, 21:9, or 2:3.
 3. Play the media and move your phone to pan and follow the action.
-4. Export a new render with your motion path and source audio preserved.
+4. Export the reframed video. You can keep the original audio and save the camera path separately.
 
 ### Key Features
 
 - Gyroscope-powered reframing with smoothing.
-- Touch fallback controls for pan and zoom.
-- Export up to 4K in HEVC.
-- HDR-aware processing with automatic tone mapping.
+- Touch controls for pan and zoom.
+- HEVC video export.
+- HDR-aware processing.
 - Motion path export to FCPXML, After Effects JSX, JSON, and CSV.
 - Voiceover recording during reframing sessions.
 
@@ -32,7 +28,7 @@ Creators regularly have usable footage in the wrong orientation. Landscape clips
 
 ReShoot is available as a free download on the App Store for iPhone with iOS 18 or later and iPad with iPadOS 18 or later.
 
-- [Download ReShoot on the App Store](https://apps.apple.com/us/app/reshoot-video-reframe-crop/id6753581365)
+- [Download ReShoot on the App Store](https://apps.apple.com/us/app/reshoot-crop-video-reframe/id6753581365)
 
 ### About Thirty Seven, Inc.
 

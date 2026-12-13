@@ -38,7 +38,7 @@ export function LandingHero({ project }: LandingHeroProps) {
           <h1 className="mt-8 max-w-3xl text-balance font-serif text-4xl leading-tight tracking-tight text-ink sm:text-5xl">
             {project.oneLiner}
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+          <p className={`${project.featuredScreenshots ? "mt-4" : "mt-6"} max-w-2xl text-lg leading-relaxed text-muted`}>
             {project.description}
           </p>
           {project.platforms.length > 0 ? (
