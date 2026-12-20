@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 
 const [base, mode = "preview"] = process.argv.slice(2);
 assert(
@@ -7,6 +8,14 @@ assert(
 );
 const origin = new URL(base).origin;
 const publicProduction = origin === "https://37.technology";
+const appLinks = await fetch(`${origin}/.well-known/assetlinks.json`, { redirect: "manual" });
+assert.equal(appLinks.status, 200, "Android App Links must load without a redirect");
+assert.match(appLinks.headers.get("content-type") ?? "", /^application\/json(?:;|$)/);
+assert.deepEqual(
+  await appLinks.json(),
+  JSON.parse(await readFile(new URL("../public/.well-known/assetlinks.json", import.meta.url), "utf8")),
+  "deployed Android associations must match the checked-in Play certificates",
+);
 const associationURL = `${origin}/.well-known/apple-app-site-association`;
 for (const method of ["GET", "HEAD"]) {
   const response = await fetch(associationURL, { method, redirect: "manual" });
