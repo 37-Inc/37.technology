@@ -62,7 +62,8 @@ Assets live in [`public/assets/projects`](public/assets/projects) — icons at �
 - Landing pages emit SoftwareApplication/WebApplication, BreadcrumbList, and FAQPage JSON-LD (`components/landing/structured-data.ts`); the homepage emits Organization/WebSite
 - `/api/og?slug=<project>` creates branded OG/Twitter cards
 - `app/sitemap.ts` and `app/robots.ts` keep search engines informed automatically
-- `public/.well-known/assetlinks.json` pairs Fax It production with `/faxit/invite` and staging with `/faxit/stage-invite`. Use each package’s Digital Asset Links SHA-256 from Play App Signing. Keep the corresponding Android manifest paths exact for devices that ignore dynamic rules. Production invitations on `thefaxitapp.com` use the same production certificate.
+- `public/.well-known/assetlinks.json` pairs Fax It production with `/faxit/invite` and `/faxit/dropbox`, and staging with `/faxit/stage-invite` and `/faxit/stage-dropbox`. Use each package’s Digital Asset Links SHA-256 from Play App Signing. Keep the corresponding Android manifest paths exact for devices that ignore dynamic rules. Production invitations on `thefaxitapp.com` use the same production certificate.
+- Register the exact Dropbox returns `https://37.technology/faxit/dropbox` and `https://37.technology/faxit/stage-dropbox` in the Fax It Dropbox app. Android exchanges the code. The Worker provides a plain-text fallback without redirects or site scripts. Keep callback query strings out of support reports and analytics.
 - `37.technology` is the primary domain; `www` 308-redirects to it in Cloudflare, matching all canonical URLs
 
 ## Legal pages

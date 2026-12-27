@@ -12,6 +12,7 @@
       "delegate_permission/common.handle_all_urls": {
         "dynamic_app_link_components": [
           { "/": "/faxit/invite" },
+          { "/": "/faxit/dropbox" },
           { "/": "*", "exclude": true }
         ]
       }
@@ -30,6 +31,7 @@
       "delegate_permission/common.handle_all_urls": {
         "dynamic_app_link_components": [
           { "/": "/faxit/stage-invite" },
+          { "/": "/faxit/stage-dropbox" },
           { "/": "*", "exclude": true }
         ]
       }

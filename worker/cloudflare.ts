@@ -21,7 +21,16 @@ export async function handleWorkerRequest(
   const url = new URL(request.url);
   let response: Response;
 
-  if (url.hostname === "www.37.technology") {
+  if (url.pathname === "/faxit/dropbox" || url.pathname === "/faxit/stage-dropbox") {
+    // Android normally opens Fax It. Keep OAuth parameters out of site scripts if the browser opens instead.
+    response = new Response("Return to Fax It and try connecting Dropbox again.", {
+      headers: {
+        "Cache-Control": "no-store",
+        "Referrer-Policy": "no-referrer",
+        "X-Robots-Tag": "noindex, nofollow",
+      },
+    });
+  } else if (url.hostname === "www.37.technology") {
     url.hostname = "37.technology";
     response = Response.redirect(url.toString(), 308);
   } else if (legacyRedirects[url.pathname.replace(/\/$/, "")]) {

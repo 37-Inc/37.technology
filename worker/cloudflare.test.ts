@@ -79,6 +79,24 @@ describe("Cloudflare routing", () => {
     },
   );
 
+  it.each(["/faxit/dropbox", "/faxit/stage-dropbox"])(
+    "keeps the OAuth query out of the website and fallback at %s",
+    async (path) => {
+      const env = environment({ DEPLOYMENT_ENV: "production" });
+      const response = await handleWorkerRequest(
+        new Request(`https://37.technology${path}?code=private-code&state=private-state`),
+        env,
+      );
+      expect(env.ASSETS.fetch).not.toHaveBeenCalled();
+      expect(response.status).toBe(200);
+      expect(response.headers.get("Content-Type")).toContain("text/plain");
+      expect(response.headers.get("Cache-Control")).toBe("no-store");
+      expect(response.headers.get("Referrer-Policy")).toBe("no-referrer");
+      expect(response.headers.get("Location")).toBeNull();
+      expect(await response.text()).toBe("Return to Fax It and try connecting Dropbox again.");
+    },
+  );
+
   it("does not permit path traversal through sharing-image slugs", async () => {
     const env = environment();
     await handleWorkerRequest(
