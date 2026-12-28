@@ -7,7 +7,7 @@ import InvitationPage, { metadata } from "./page";
 vi.mock("next/navigation", () => ({ useSearchParams: () => new URLSearchParams() }));
 
 describe("static invitation page", () => {
-  const sharePath = "/assets/projects/faxit/invitation-share-v2.png";
+  const sharePath = "/assets/projects/faxit/invitation-share-v3.png";
 
   it("publishes generic query-free, noindex metadata", () => {
     expect(metadata.title).toEqual({ absolute: "A little credit. An easier fax." });

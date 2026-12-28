@@ -1,4 +1,5 @@
 # Preserve previously shared Fax It artwork URLs.
 /assets/projects/faxit.jpg /assets/projects/faxit-icon.webp 301
 /assets/projects/faxit.svg /assets/projects/faxit-icon.webp 301
-/assets/projects/faxit/invitation-share.png /assets/projects/faxit/invitation-share-v2.png 301
+/assets/projects/faxit/invitation-share.png /assets/projects/faxit/invitation-share-v3.png 301
+/assets/projects/faxit/invitation-share-v2.png /assets/projects/faxit/invitation-share-v3.png 301
