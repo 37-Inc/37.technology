@@ -76,7 +76,7 @@ async function main() {
     },
   );
   await writeFile(
-    "public/assets/projects/faxit/invitation-share-v2.png",
+    "public/assets/projects/faxit/invitation-share-v3.png",
     Buffer.from(await image.arrayBuffer()),
   );
 }
