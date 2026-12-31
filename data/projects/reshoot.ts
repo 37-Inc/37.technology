@@ -6,14 +6,14 @@ export const reshoot: Project = {
   category: "Free video editor for iPhone and iPad",
   oneLiner: "One take. Six ways to frame it.",
   description:
-    "Turn a landscape video into a vertical clip and a square post in one take. Tilt your phone or drag the frame to follow the action.",
+    "Tilt or drag to follow the action in a landscape video. Make a vertical clip, then add a square version without recording again.",
   problem: {
     heading: "The singer walks out of the crop.",
     body: "You filmed the whole stage. Now you want a vertical clip for Reels, Shorts or TikTok, but the singer keeps moving past the edge of the frame.",
   },
   solution: {
     heading: "Follow the singer as the video plays.",
-    body: "Choose a vertical frame and a square one. Tap Record and pan across the stage. The guides show where the singer fits in both shots.",
+    body: "Choose a vertical frame and tap Record. Pan across the stage as the singer moves, then pinch to zoom in for the chorus.",
   },
   features: [
     {
@@ -25,8 +25,8 @@ export const reshoot: Project = {
       body: "Tilt your device to pan with the gyroscope, or drag the frame in Touch mode. Pinch to zoom in on a detail.",
     },
     {
-      title: "Export multiple formats",
-      body: "Record one camera move for several aspect ratios. Preview each video, then share one or use Share All when every version is ready.",
+      title: "Add aspect ratios after recording",
+      body: "On the results screen, tap + to add another format. Each cut uses the pan, zoom and timing you recorded.",
     },
     {
       title: "Turn a photo into a video",
@@ -44,11 +44,15 @@ export const reshoot: Project = {
   faqs: [
     {
       question: "How do I convert a landscape video to portrait on iPhone?",
-      answer: "Open your clip in ReShoot. Tap the aspect ratio at the top and choose 9:16 for a vertical video. Tap Record to start reframing, tap again to pause, then tap Done to preview and share your clip.",
+      answer: "Open your clip in ReShoot. Tap the aspect ratio at the top and make sure 9:16 is checked. Tap Record to start reframing, tap again to pause, then tap Done to preview and share your clip.",
     },
     {
       question: "How do I export more than one aspect ratio?",
-      answer: "Open the aspect ratio picker and turn on Multi-format export. Choose any combination of 9:16, 16:9, 1:1, 4:5, 21:9 and 2:3. The overlapping guides show what stays visible in every version. Each export uses the same timing and camera move.",
+      answer: "Before recording, tap the aspect ratio at the top. Choose any combination of 9:16, 16:9, 1:1, 4:5, 21:9 and 2:3. Tap a checked format to remove it, keeping at least one. The guides show what fits in each frame.",
+    },
+    {
+      question: "Can I add another aspect ratio after recording?",
+      answer: "Yes. After you pause recording, tap Done to see your results. Before leaving that screen, tap + next to the aspect ratios and choose another format. Share one version or tap Share All once every cut is ready.",
     },
     {
       question: "Can I use 4K footage? What resolution will I get?",
@@ -79,7 +83,7 @@ export const reshoot: Project = {
   seo: {
     title: "ReShoot — Crop & Reframe Video on iPhone and iPad",
     description:
-      "Turn landscape video into portrait or square. Pan, zoom and export up to six aspect ratios in one take with ReShoot, free on iPhone and iPad.",
+      "Turn landscape video into portrait or square with ReShoot, free on iPhone and iPad. Choose up to six aspect ratios before or after recording.",
   },
   applicationCategory: "MultimediaApplication",
   theme: {
@@ -94,10 +98,10 @@ export const reshoot: Project = {
   screenshots: [
     "A vertical frame around a surfer in a wide shot of a breaking wave",
     "A skater framed in ReShoot with controls for panning by gyro or touch",
-    "Overlapping crop guides and three selected aspect ratios in the format picker",
+    "ReShoot’s overlapping crop guides with 9:16 portrait and 16:9 landscape checked in the aspect ratio picker",
     "The same street scene exported in landscape, square and portrait formats",
     "A zoomed view of a lakeside cabin framed within a still photo",
-    "ReShoot’s video preview with controls to share one version or all formats",
+    "A square cut beside the original portrait format, with a plus button to add another aspect ratio after recording",
   ].map((alt, index) => ({
     src: `/assets/projects/reshoot/screenshot-${index + 1}.webp`,
     width: 442,

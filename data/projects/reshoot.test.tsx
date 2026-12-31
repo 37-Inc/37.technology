@@ -27,6 +27,13 @@ describe("ReShoot landing page", () => {
     }
   });
 
+  it("explains how to add a format to an existing take without the old switch", async () => {
+    const html = renderToStaticMarkup(await ProjectPage(props));
+    expect(html).not.toMatch(/multi-format export/i);
+    expect(html).toMatch(/aspect ratios? after recording/i);
+    expect(html).toMatch(/tap \+ next to the aspect ratios/i);
+  });
+
   it("keeps the store, search and support copy consistent with crop-sized exports", async () => {
     const metadata = await generateMetadata(props);
     expect(metadata.alternates?.canonical).toBe("https://37.technology/reshoot");
