@@ -7,8 +7,8 @@ const statements = JSON.parse(
 const relation = "delegate_permission/common.handle_all_urls";
 
 it.each([
-  ["com.threeseven.technology.faxit", "/faxit/invite", "D1:6C:96:EA:4E:72:A7:6D:4C:03:AF:4C:BE:47:6A:BA:23:24:83:F6:11:76:61:07:6B:E0:60:18:5E:CC:D3:B7"],
-  ["com.threeseven.technology.faxit.staging", "/faxit/stage-invite", "F0:CE:BF:78:6E:75:DF:8A:CB:7E:0B:A3:09:D6:8D:D0:8E:8F:3C:74:C3:3E:6C:2F:ED:4D:1B:C0:ED:9E:75:F9"],
+  ["technology.thirtyseven.fax", "/faxit/invite", "E1:26:CE:9D:23:BF:D3:CD:74:FC:61:47:3B:C2:56:7C:B1:5B:BC:40:CA:D6:BC:E6:35:BA:AF:2E:58:0B:5C:06"],
+  ["technology.thirtyseven.fax.staging", "/faxit/stage-invite", "AD:67:52:0F:D2:BB:F6:03:38:5B:20:8E:29:7F:90:EC:2C:DE:86:A5:4F:8D:0D:D1:65:5D:1A:5F:B4:6D:4B:19"],
 ])("limits %s to its own Play certificate, invitation and Dropbox paths", (pkg, path, fingerprint) => {
   const oauth = pkg.endsWith(".staging") ? "/faxit/stage-dropbox" : "/faxit/dropbox";
   const matches = statements.filter(
