@@ -19,10 +19,10 @@ describe("staging invitation", () => {
   it("labels the environment conspicuously and never opens a production claim", () => {
     const html = renderToStaticMarkup(<StagingInvitationPage />);
     expect(html).toContain("Staging invitation. Test credits only.");
-    expect(html).toContain("Do not enter this code in the App Store build.");
+    expect(html).toContain("This code works only in staging.");
     expect(html).toContain("Copy Code");
     expect(html).toContain("faxit://stage-invite?");
     expect(html).not.toContain("faxit://invite");
-    expect(html).not.toContain("apps.apple.com");
+    expect(html).not.toMatch(/apps\.apple\.com|play\.google\.com/);
   });
 });

@@ -8,6 +8,7 @@ export interface PlatformLink {
   label: string;
   url: string;
   kind: PlatformKind;
+  primary?: boolean;
 }
 
 export interface Feature {

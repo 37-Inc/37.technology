@@ -3,9 +3,9 @@ import { siteConfig } from "@/data/site";
 import { Invitation } from "./Invitation";
 
 const title = "A little credit. An easier fax.";
-const description = "An invitation to Fax It for iPhone, iPad and Mac.";
+const description = "An invitation to Fax It for Android, iPhone, iPad and Mac.";
 const canonical = `${siteConfig.url}/faxit/invite`;
-const image = `${siteConfig.url}/assets/projects/faxit/invitation-share-v3.png`;
+const image = `${siteConfig.url}/assets/projects/faxit/invitation-share-v4.png`;
 
 export const metadata: Metadata = {
   title: { absolute: title },

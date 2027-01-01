@@ -1,5 +1,7 @@
 # Fax It website: earned-credit readiness
 
+**Historical October 2026 review.** For the current release, see the [Android launch and policy checks](faxit-android-launch/README.md).
+
 Reviewed October 22, 2026 (Pacific). Website work: `roadmap-j73d5.8`. Gated publication/screenshots: `roadmap-j73d5.10`; App Privacy/ATT reconciliation: `roadmap-j73d5.9`; existing dependency-advisory triage: `roadmap-gtdwd`.
 
 ## Publication decision

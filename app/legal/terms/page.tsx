@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <Prose title="Terms of Service" intro="Effective date: October 22, 2026">
+    <Prose title="Terms of Service" intro="Revised January 1, 2027. Effective upon publication.">
       <p>
         These are the terms of service for all products published by Thirty
         Seven, Inc., including Stitch It, Fax It, ColorCub, ReShoot, HowHigh,
@@ -46,45 +46,61 @@ export default function TermsPage() {
       <h3>Credits</h3>
       <p>
         Sending uses account credits or usage included in your subscription.
-        Credits can be purchased through Apple&apos;s in-app purchase system.
-        US and Canadian destinations use one credit per page; other supported
-        destinations use two. A cover page counts as a page. Unused prepaid
-        credits do not expire. Check the destination, page count, and current
-        in-app price or plan terms before sending.
+        You can buy credits through the App Store or Google Play. US and
+        Canadian destinations use one credit per page. Other supported
+        destinations use two credits per page. A cover page counts as a page.
+        Check the destination, page count, and current price or plan terms
+        before sending.
+      </p>
+      <p>
+        Purchased credits and referral credits never expire. New credits
+        earned from ads expire seven days after they are added to your
+        balance. Earlier credits keep their original terms.
       </p>
       <h3>Optional earned-credit offers</h3>
       <p>
-        Referral and rewarded-ad features are being tested and are not yet
-        available in the public app. When offered in a supported version, the
-        app shows the reward and eligibility before you participate. Rewards
-        may differ by offer or participant; a pending grant is not yet an
-        available credit. Confirmed earned credits join the same account
-        balance and have the same sending value as purchased credits.
+        The app shows available offers and eligibility before you participate.
+        Rewards may differ by offer or participant. You can use a reward once
+        it has been verified and added to your balance. Earned credits have
+        the same sending value as purchased credits.
       </p>
       <p>
-        Sharing an invitation alone does not earn credits. A signed-in,
-        non-anonymous account must claim the invitation; an account can accept
-        one incoming invitation and cannot claim its own code. Optional
-        rewarded ads are for eligible iPhone and iPad accounts, not Mac. Ad
-        inventory is not guaranteed, and completion must be verified before
-        the reward is granted. Neither earning nor receiving a referral
-        requires notification permission. These offers do not provide a free
-        receiving number or require you to watch ads to use purchased credits.
+        Sharing an invitation alone does not earn credits. A signed-in user
+        must claim it. Each account can accept one invitation and cannot
+        claim its own code. Neither party needs to enable notifications.
+      </p>
+      <p>
+        Eligible users on Android, iPhone, or iPad may choose to watch a
+        rewarded ad when one is available. Mac supports referrals only.
+        We verify completion before granting ad credits. These offers do not
+        provide a free receiving number. You can use purchased credits
+        without watching ads.
       </p>
       <h3>Fax It Number subscription</h3>
       <p>
-        Fax It Number subscriptions provide an available US or Canadian fax
-        number, not a local number in every country. Purchase availability
-        and pricing depend on your App Store storefront; the number&apos;s
-        country is not a restriction to US or Canadian customers. Each plan
-        (&ldquo;Fax It Number&rdquo; and
-        &ldquo;Fax It Number Unlimited&rdquo;) grants use of a single phone
-        number we provision on your behalf, with the page allowance shown on
-        the in-app subscription screen. Pages beyond the allowance are billed
-        against your credit balance at the standard per-page rate; we may pause
-        transmission once available credits are exhausted. Upgrades take effect
-        immediately with prorated billing under Apple&apos;s rules; downgrades
-        take effect at the end of the current billing period.
+        Purchase availability and pricing depend on your App Store or Google
+        Play country. You can choose an available US or Canadian fax
+        number even if you subscribe from another supported country.
+      </p>
+      <p>
+        Each Fax It Number or Fax It Number Unlimited subscription lets you
+        select one number. You can start sending with your plan and choose
+        that number later. Receiving requires an active number. Your plan
+        covers the usage shown in the app. On the limited plan, each page
+        received or sent to the US or Canada counts as one page. Each page
+        sent to other supported destinations counts as two. Usage beyond
+        your allowance draws on your credit balance at the standard rate.
+        We may pause transmission if you run out of credits.
+      </p>
+      <p>
+        Manage or cancel through the store where you subscribed, even if you
+        switch devices. For monthly plan changes on Google Play, an upgrade
+        to Unlimited takes effect immediately. Google Play charges the price
+        difference for the rest of your billing period. On the App Store,
+        upgrades take effect immediately and Apple refunds the unused
+        portion of your previous plan. On both stores, a downgrade takes
+        effect at the next renewal. Review the price and timing shown by the
+        store before you confirm.
       </p>
       <h3>Phone number assignment and release</h3>
       <p>

@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import { Invitation } from "./Invitation";
 import { InvitationClient, parseInvitation } from "./InvitationClient";
 
 const { search } = vi.hoisted(() => ({ search: { value: "" } }));
@@ -33,7 +34,7 @@ describe("invitation links", () => {
     const html = renderToStaticMarkup(<InvitationClient />);
     expect(html).not.toContain("faxit://");
     expect(html).not.toContain("Copy Code");
-    expect(html).toContain("App Store");
+    expect(renderToStaticMarkup(<Invitation />)).toContain("Google Play");
     expect(html).toContain("recognizable invitation code");
   });
 
@@ -57,6 +58,12 @@ describe("invitation links", () => {
     expect(html).toContain("Copy Code");
     expect(html).not.toContain("private");
     expect(html).not.toContain("example.com");
+    const page = renderToStaticMarkup(<Invitation />);
+    const stores = Array.from(page.matchAll(/href="(https:\/\/(?:play\.google|apps\.apple)\.com[^"]+)"/g), (match) => match[1]);
+    expect(stores).toHaveLength(2);
+    for (const url of stores) {
+      expect(url).not.toMatch(/ABCD7K9M|code=|offer=|private|redirect|referrer/i);
+    }
   });
 
   it("routes staging codes only to the stage-invite host and keeps manual fallback", () => {

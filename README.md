@@ -57,6 +57,7 @@ Copy rules: every claim must be verifiable from the App Store listing, the offic
 Assets live in [`public/assets/projects`](public/assets/projects) — icons at ≤192px, screenshots resized to ≤960px tall and encoded as WebP before committing.
 
 ## SEO & sharing
+- See [Fax It Android launch checks](docs/faxit-android-launch/README.md) for the public Play listing, companion site, invitation fallback and policy review.
 - Site-wide metadata lives in [`app/layout.tsx`](app/layout.tsx); `data/site.ts` holds the site config
 - Per-project `generateMetadata` sets absolute titles (bypassing the layout template), descriptions, keywords, and canonicals
 - Landing pages emit SoftwareApplication/WebApplication, BreadcrumbList, and FAQPage JSON-LD (`components/landing/structured-data.ts`); the homepage emits Organization/WebSite

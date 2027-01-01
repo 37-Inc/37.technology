@@ -13,7 +13,7 @@ export function Prose({ title, intro, children }: ProseProps) {
         <h1 className="font-serif text-4xl tracking-tight text-ink">{title}</h1>
         {intro ? <p className="text-lg text-muted">{intro}</p> : null}
       </header>
-      <div className="prose text-base leading-relaxed text-ink [&>p]:mt-6 [&>ul]:mt-6 [&>ul]:list-disc [&>ul]:pl-6 [&>a]:text-ink [&>a]:underline">
+      <div className="prose wrap-anywhere text-base leading-relaxed text-ink [&>p]:mt-6 [&>ul]:mt-6 [&>ul]:list-disc [&>ul]:pl-6 [&>a]:text-ink [&>a]:underline">
         {children}
       </div>
     </section>

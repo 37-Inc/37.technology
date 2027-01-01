@@ -7,7 +7,7 @@ import InvitationPage, { metadata } from "./page";
 vi.mock("next/navigation", () => ({ useSearchParams: () => new URLSearchParams() }));
 
 describe("static invitation page", () => {
-  const sharePath = "/assets/projects/faxit/invitation-share-v3.png";
+  const sharePath = "/assets/projects/faxit/invitation-share-v4.png";
 
   it("publishes generic query-free, noindex metadata", () => {
     expect(metadata.title).toEqual({ absolute: "A little credit. An easier fax." });
@@ -31,11 +31,14 @@ describe("static invitation page", () => {
   it("explains installation, reopening, manual claim and old-app fallback without promising an amount", () => {
     const html = renderToStaticMarkup(<InvitationPage />);
     expect(html).toContain("Install Fax It, then reopen this invitation or enter its code in Account.");
-    expect(html).toContain("does not carry the code");
-    expect(html).toContain("Sign in with Apple");
+    expect(html).toContain("Save the code first");
+    expect(html).toContain("Sign in to Fax It with Google or Apple");
     expect(html).toContain("Have an invitation code?");
     expect(html).toContain("update Fax It");
-    expect(html).toContain("iPhone, iPad and Mac");
+    expect(metadata.description).toContain("Android, iPhone, iPad and Mac");
+    expect(html).not.toContain("no Android");
+    expect(html).toContain('href="https://play.google.com/store/apps/details?id=technology.thirtyseven.fax" rel="noreferrer"');
+    expect(html).toContain('id1458261691" rel="noreferrer"');
     expect(html).not.toMatch(/\d+ (?:free )?credits?/);
     expect(html).not.toContain("<form");
   });

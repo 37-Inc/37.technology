@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <Prose title="Privacy Policy" intro="Effective date: December 8, 2026">
+    <Prose title="Privacy Policy" intro="Revised January 1, 2027. Effective upon publication.">
       <p>
         Thirty Seven, Inc. keeps data collection intentionally minimal. This
         policy explains what we collect, how we use it, and your choices. It is
@@ -214,9 +214,9 @@ export default function PrivacyPage() {
       </p>
       <h3>The Fax It website</h3>
       <p>
-        The thefaxitapp.com website uses PostHog and Google Analytics 4 to
-        understand visits, site interactions, and clicks to our App Store
-        listing. Analytics event collection is configured to wait until you
+        On thefaxitapp.com, we use PostHog and Google Analytics 4 to understand
+        visits, site interactions, and clicks to our App Store and Google Play
+        listings. Analytics event collection is configured to wait until you
         accept or decline in the cookie banner. The PostHog script may load
         before you make that choice. We store your choice in your browser&apos;s
         local storage, including when you decline.
@@ -240,6 +240,16 @@ export default function PrivacyPage() {
         storage, ad personalization, and Google signals are disabled. You can
         review or change your choice at any time using &ldquo;Cookie
         settings&rdquo; in the site footer.
+      </p>
+      <h3>Importing from Dropbox</h3>
+      <p>
+        If you connect Dropbox, Dropbox handles sign-in and asks you to
+        authorize access to the Fax It app folder (Apps/FaxIt). Fax It can
+        list files and folders there, read metadata such as file names,
+        and download a document you select to your device for preview or
+        attachment. Fax It has read-only access to this folder. On Android,
+        the app keeps its short-lived access token in memory and clears it
+        when you disconnect. You can revoke access in Dropbox settings.
       </p>
       <h3>Outbound fax data</h3>
       <p>
@@ -285,9 +295,8 @@ export default function PrivacyPage() {
       </p>
       <h3>Referrals and earned credits</h3>
       <p>
-        Optional referral and rewarded-ad features are being tested and are
-        not yet available in the public app. The following practices apply
-        when you use those features in a supported version.
+        Referrals and rewarded ads are optional. The following practices apply
+        when you use these features in a supported version.
       </p>
       <p>
         Referrals use a public invitation code, not your name or email address
@@ -302,19 +311,21 @@ export default function PrivacyPage() {
       </p>
       <h3>Rewarded ads and privacy choices</h3>
       <p>
-        Where optional rewarded ads are enabled on iPhone or iPad, Google
+        Where optional rewarded ads are enabled on Android, iPhone, or iPad, Google
         AdMob, enabled mediation partners such as AppLovin and Unity Ads, and
         Google&apos;s User Messaging Platform handle ad delivery and consent
         choices as described in Mobile Advertising above. Supported ad-enabled
         mobile versions may also show banner ads. Subscribers remain ad-free.
-        Native Mac does not show rewarded video ads.
+        Fax It for Mac does not show rewarded ads. On Android, enabled ad
+        partners may also process app usage data, such as time spent in the
+        app, for advertising and measurement.
       </p>
       <p>
         Before requesting an ad, the app updates consent information and
         presents Google&apos;s consent form where required. Where Google
-        requires an ongoing privacy control, the credit screen provides
-        &ldquo;Ad Privacy Choices.&rdquo; Apple&apos;s tracking permission
-        is a separate system choice that you can manage in device Settings.
+        requires an ongoing privacy control, open &ldquo;Ad Privacy Choices&rdquo; in
+        the app. Android advertising privacy settings and Apple&apos;s
+        tracking permission are separate controls in your device settings.
         Buying credits and using an existing balance do not require watching
         an ad.
       </p>
@@ -336,7 +347,8 @@ export default function PrivacyPage() {
       <p>
         If you allow notifications, we associate your device&apos;s push
         token with your signed-in account to send fax-status or referral-credit
-        notifications. Apple and Firebase process delivery.
+        notifications. Firebase processes delivery on Android and Apple devices.
+        Apple also processes delivery on its devices.
         You can decline or change notification permission in system Settings;
         allowing notifications is not a requirement for earning credits.
       </p>
@@ -505,7 +517,13 @@ export default function PrivacyPage() {
           in-app purchases and subscriptions.{" "}
           <a href="https://www.apple.com/legal/privacy/">
             apple.com/legal/privacy
-          </a>
+          </a>{" and "}
+          <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>
+        </li>
+        <li>
+          <strong>Dropbox</strong> — optional document imports from the Fax It
+          app folder.{" "}
+          <a href="https://www.dropbox.com/privacy">dropbox.com/privacy</a>
         </li>
         <li>
           <strong>RevenueCat, Inc.</strong> — subscription entitlement
