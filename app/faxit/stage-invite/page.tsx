@@ -4,7 +4,7 @@ import { Invitation } from "../invite/Invitation";
 import { metadata as invitationMetadata } from "../invite/page";
 
 const title = "Fax It Staging Invitation";
-const description = "Test invitation. Use the staging Fax It build, not the App Store build.";
+const description = "Test invitation for the Fax It staging build only.";
 const canonical = `${siteConfig.url}/faxit/stage-invite`;
 
 export const metadata: Metadata = {

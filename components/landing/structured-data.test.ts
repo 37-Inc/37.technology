@@ -31,20 +31,21 @@ describe("software application JSON-LD", () => {
   it("describes Fax It without turning optional receiving into a requirement", () => {
     const data = buildSoftwareApplicationLd(faxit);
 
-    expect(data.operatingSystem).toBe("iOS, iPadOS, macOS");
+    expect(data.operatingSystem).toBe("iOS, iPadOS, macOS, Android");
     expect(data.featureList).toContain("Send without a subscription");
-    expect(data.featureList).toContain("One account across Apple devices");
+    expect(data.featureList).toContain("One account across devices");
     expect(data.featureList).toContain(
       "Bring Fax It into a local automation workflow."
     );
     expect(data.screenshot).toContain(
-      "https://37.technology/assets/projects/faxit/hero-platforms.webp"
+      "https://37.technology/assets/projects/faxit/fax-without-a-machine.webp"
     );
     expect(data.screenshot).toContain(
       "https://37.technology/assets/projects/faxit/mac-automation.webp"
     );
     expect(data.downloadUrl).toEqual([
       "https://apps.apple.com/us/app/fax-it-send-receive-fax/id1458261691",
+      "https://play.google.com/store/apps/details?id=technology.thirtyseven.fax",
     ]);
     expect(data.offers).toMatchObject({
       price: "0",

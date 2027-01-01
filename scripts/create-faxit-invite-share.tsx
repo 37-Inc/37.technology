@@ -56,7 +56,7 @@ async function main() {
           fontSize: 24,
         }}
       >
-        <span>An invitation for iPhone, iPad and Mac.</span>
+        <span>An invitation for Android, iPhone, iPad and Mac.</span>
         <span>37.technology</span>
       </div>
     </div>,
@@ -76,7 +76,7 @@ async function main() {
     },
   );
   await writeFile(
-    "public/assets/projects/faxit/invitation-share-v3.png",
+    "public/assets/projects/faxit/invitation-share-v4.png",
     Buffer.from(await image.arrayBuffer()),
   );
 }

@@ -50,7 +50,9 @@ export function PlatformButtons({ platforms, projectSlug }: PlatformButtonsProps
             "inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium",
             "transition duration-150 ease-out hover:-translate-y-0.5",
             "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#d1b59a]",
-            platformStyles[platform.kind]
+            platform.primary
+              ? "min-h-11 flex-auto justify-center bg-ink text-surface sm:flex-none"
+              : platformStyles[platform.kind]
           )}
         >
           {platformIcons[platform.kind]}

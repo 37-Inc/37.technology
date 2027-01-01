@@ -52,6 +52,8 @@ for (const method of ["GET", "HEAD"]) {
 for (const path of [
   "/",
   "/faxit",
+  "/faxit/invite",
+  "/faxit/stage-invite",
   "/quickkey",
   "/contact",
   "/news",
@@ -82,10 +84,19 @@ for (const path of [
     assert.match(body, /href="\/news\/quickkey-joins-thirty-seven"/);
   }
   if (path === "/faxit") {
-    assert.match(body, /Fax for less\./);
+    assert.match(body, /Send a fax\. Pay by the page\./);
     assert.match(body, /https:\/\/37\.technology\/faxit/);
     assert.match(body, /SoftwareApplication/);
-    assert.match(body, /hero-platforms\.webp/);
+    assert.match(body, /fax-without-a-machine\.webp/);
+  }
+  if (path.startsWith("/faxit")) {
+    const visible = body.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
+    if (path === "/faxit/stage-invite") {
+      assert.doesNotMatch(visible, /apps\.apple\.com|play\.google\.com/);
+    } else {
+      assert(visible.includes('href="https://play.google.com/store/apps/details?id=technology.thirtyseven.fax"'));
+      assert.match(visible, /id1458261691/);
+    }
   }
   if (path === "/robots.txt")
     assert.match(

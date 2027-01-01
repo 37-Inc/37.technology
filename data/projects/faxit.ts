@@ -3,14 +3,13 @@ import type { Project } from "./types";
 export const faxit: Project = {
   slug: "faxit",
   name: "Fax It",
-  category: "Pay-per-page fax app for iPhone, iPad, and Mac",
-  oneLiner:
-    "Fax for less. Simple sending and receiving. iPhone, iPad & Mac.",
+  category: "Fax app for Android, iPhone, iPad, and Mac",
+  oneLiner: "Send a fax. Pay by the page.",
   description:
-    "Send a fax from iPhone, iPad, or Mac with non-expiring credits and no required sending subscription. Add an optional US or Canadian fax number when you need to receive.",
+    "Scan a form or attach a PDF, check the cost, and track delivery. Send with credits or choose a plan with a US or Canadian fax number for replies.",
   problem: {
     heading: "An occasional fax should not become another subscription.",
-    body: "You have a form, application, or signed document that still has to reach a fax number. You need a clear way to send it, confirm delivery, and move on - without maintaining a fax machine or paying every month just to send.",
+    body: "You have a form, application, or signed document that still has to reach a fax number. You need a clear way to send it, confirm delivery, and move on. You may only need to fax once.",
   },
   solution: {
     heading: "Pay by the page. Add a number only when you need one.",
@@ -18,24 +17,24 @@ export const faxit: Project = {
   },
   options: {
     heading: "Ways to fax",
-    intro: "Buy credits for an occasional fax, or get a number with an optional ad-free plan.",
+    intro: "Buy or earn credits for an occasional fax, or get a number with an ad-free plan.",
     items: [
       {
         title: "Pay as you go",
         status: "available",
         body: "Buy credits in the app for the fax you need to send. No sending subscription required.",
         details: [
-          "Unused credits do not expire.",
-          "Use the same balance on iPhone, iPad, and Mac.",
+          "Purchased credits never expire.",
+          "Use your balance on Android, iPhone, iPad, and Mac.",
         ],
       },
       {
         title: "Earn free fax credits",
-        status: "upcoming",
-        body: "Two optional earning methods are in testing. Neither is available in the public app yet.",
+        status: "available",
+        body: "Check the app for available offers, eligibility, and pending rewards.",
         details: [
-          "On iPhone or iPad: watch an eligible ad when available. No rewarded video on Mac.",
-          "On iPhone, iPad, or Mac: invite a friend who signs in and claims your invitation.",
+          "Watch an eligible ad on Android, iPhone, or iPad when one is available. New ad credits expire after 7 days.",
+          "Invite a friend who signs in and claims your invitation. Referral credits never expire.",
         ],
       },
       {
@@ -48,7 +47,7 @@ export const faxit: Project = {
         ],
       },
     ],
-    note: "One credit sends one page to a US or Canadian destination; other supported destinations use two credits per page. A cover page counts as a page. See the app for current prices and plan terms.",
+    note: "One credit sends one page to a US or Canadian destination. Other supported destinations use two credits per page. A cover page counts as a page. See the app for current prices and plan terms.",
     links: [
       { label: "Why we keep pay-per-page sending", href: "/news/why-fax-it-keeps-pay-per-page-sending" },
       { label: "Meet Fax It for Mac", href: "/news/fax-it-comes-to-mac" },
@@ -61,7 +60,7 @@ export const faxit: Project = {
     },
     {
       title: "Scan, import, and add a cover page",
-      body: "Scan paper on iPhone or iPad, or import PDFs and images. Arrange the pages, add a cover page, and review the fax before sending.",
+      body: "Scan paper on a supported Android phone, iPhone, or iPad. You can also import PDFs and images, arrange the pages, and review the fax before sending.",
     },
     {
       title: "Know when it arrived",
@@ -72,8 +71,8 @@ export const faxit: Project = {
       body: "Optional monthly plans add a dedicated US or Canadian fax number and an inbox for received documents.",
     },
     {
-      title: "One account across Apple devices",
-      body: "Use the same signed-in account, credit balance, fax number, and history on iPhone, iPad, and Mac.",
+      title: "One account across devices",
+      body: "Sign in to the same Fax It account on Android, iPhone, iPad, or Mac to see your credit balance, fax number, and history.",
     },
     {
       title: "Native Mac workflow",
@@ -82,8 +81,8 @@ export const faxit: Project = {
   ],
   useCases: [
     {
-      title: "One important form",
-      body: "Send an application, signed agreement, government form, or other document without committing to a sending subscription.",
+      title: "A signed form on the go",
+      body: "On Android, tap Add Document to scan a form or choose a file. Check the page count and cost before you send, then open Sent to follow delivery.",
     },
     {
       title: "A fax number for replies",
@@ -106,14 +105,14 @@ export const faxit: Project = {
         drawback:
           "It means traveling, waiting, and handing an important document to another service.",
         advantage:
-          "Scan or import the document, review the pages, and send from iPhone, iPad, or Mac.",
+          "Scan or import the document, review the pages, and send from Android, iPhone, iPad, or Mac.",
       },
       {
         alternative: "A one-size subscription",
         drawback:
           "One billing model rarely fits both a single outgoing fax and someone who needs a permanent number.",
         advantage:
-          "Use non-expiring page credits for sending or choose a number plan when you need to receive.",
+          "Use purchased credits for sending or choose a number plan when you need to receive.",
       },
       {
         alternative: "Emailing the document instead",
@@ -126,39 +125,54 @@ export const faxit: Project = {
   },
   faqs: [
     {
-      question: "Can I send a fax for free with Fax It?",
+      question: "How do I send a fax from Android?",
       answer:
-        "Fax It is free to download. Sending in the current public app uses paid credits or a plan's included usage. Optional free credits from rewarded ads or referrals are being tested and are not publicly available yet. Receiving requires a paid number subscription.",
+        "Install Fax It from Google Play. Enter the recipient’s fax number and tap Add Document to scan on a supported phone, choose a photo, or attach a PDF. Review the pages and estimated cost before sending. You can check delivery in Sent.",
     },
     {
-      question: "How will earning free fax credits work?",
+      question: "Can I send a fax for free with Fax It?",
       answer:
-        "The upcoming options are an eligible rewarded ad on iPhone or iPad, or an invitation that a friend signs in and claims. Sharing a link alone will not earn credits. The app will show the offer, eligibility, and grant status; amounts may vary and pending credits are not yet granted. Mac will support referrals, not rewarded video ads.",
+        "Fax It is free to download. You can send using earned credits, purchased credits, or your plan’s included usage. Receiving requires a paid number subscription and an active fax number.",
+    },
+    {
+      question: "How can I earn fax credits?",
+      answer:
+        "You can invite a friend from any supported device. Your friend must sign in and claim your invitation. You can also watch an eligible ad on Android, iPhone, or iPad when one is available. Mac supports invitations only. The app shows eligibility, reward amounts, and pending credits. You can use credits once they appear in your balance.",
     },
     {
       question: "How many credits does a fax use?",
       answer:
-        "Sending to a US or Canadian destination uses one credit per page. Other supported international destinations use two credits per page. Cover pages count. Purchased and future earned credits have the same sending value; a credit does not always equal an international page.",
+        "Sending to a US or Canadian destination uses one credit per page. Other supported international destinations use two credits per page. Cover pages count. Purchased and earned credits have the same sending value.",
     },
     {
       question: "Do I need a subscription to send a fax?",
       answer:
-        "No. Pay-per-page sending is available with credits purchased in the app. A monthly plan is optional and is intended for people who want a dedicated receiving number and plan-covered usage.",
+        "No. You can send using credits. A monthly plan includes sending and lets you choose an available US or Canadian fax number for receiving.",
     },
     {
       question: "Do unused Fax It credits expire?",
       answer:
-        "No. Unused page credits remain on your Fax It account for a future fax.",
+        "Purchased credits and referral credits never expire. New credits from ads expire 7 days after they reach your balance. Earlier credits keep their original terms.",
     },
     {
       question: "Can Fax It receive faxes?",
       answer:
-        "Yes. A Fax It Number plan provides a dedicated US or Canadian fax number. Incoming faxes appear in the app's Inbox as documents you can open, save, or share.",
+        "Yes. With a monthly plan, choose an available US or Canadian fax number to start receiving. Incoming faxes appear in the app's Inbox as documents you can open, save, or share.",
     },
     {
-      question: "Can I use the same Fax It account on iPhone, iPad, and Mac?",
+      question: "Can I use the same Fax It account on Android and Apple devices?",
       answer:
-        "Yes. Fax It is native on iPhone, iPad, and Mac. Your signed-in account keeps the same credit balance, fax number, and sent or received history available across those devices.",
+        "Yes. Use the same sign-in method and account on Android, iPhone, iPad, or Mac. Your balance, number, and fax history belong to that Fax It account.",
+    },
+    {
+      question: "How do I manage a subscription I bought on Android?",
+      answer:
+        "Open Google Play with the Google Account you used to subscribe. Under Payments & subscriptions, open Subscriptions and select Fax It. If you subscribed through Apple, use your Apple Account’s subscription settings, even if you now use Android.",
+    },
+    {
+      question: "How do I attach a PDF from Dropbox on Android?",
+      answer:
+        "Put the PDF in Apps/FaxIt in Dropbox. In Fax It, tap Add Document, choose Dropbox, and connect your account. Pick the PDF to preview it before attaching it. Fax It can read only its own app folder.",
     },
     {
       question: "How do I know whether my fax was delivered?",
@@ -172,6 +186,8 @@ export const faxit: Project = {
     },
   ],
   keywords: [
+    "fax app for Android",
+    "send a fax from Android",
     "fax app for iPhone",
     "fax app for Mac",
     "send a fax from iPhone",
@@ -184,9 +200,9 @@ export const faxit: Project = {
     "dedicated fax number app",
   ],
   seo: {
-    title: "Fax It: Send & Receive Faxes on iPhone, iPad & Mac",
+    title: "Fax It for Android, iPhone, iPad and Mac",
     description:
-      "Free download for iPhone, iPad and Mac. Send faxes with non-expiring paid credits, no sending subscription, or add an optional US/Canadian fax number.",
+      "Send a fax from Android, iPhone, iPad, or Mac with earned or paid credits. Choose a monthly plan to receive faxes at a US or Canadian number.",
   },
   applicationCategory: "BusinessApplication",
   theme: {
@@ -194,13 +210,13 @@ export const faxit: Project = {
     accentSoft: "#eef5ff",
     accentInk: "#174b9f",
   },
-  tags: ["iOS", "iPadOS", "macOS", "Business", "Productivity"],
+  tags: ["Android", "iOS", "iPadOS", "macOS", "Business", "Productivity"],
   hero: "/assets/projects/faxit-icon.webp",
   heroMedia: {
-    src: "/assets/projects/faxit/hero-platforms.webp",
-    width: 960,
-    height: 600,
-    alt: "Fax It showing the same delivered fax on iPhone, iPad, and Mac",
+    src: "/assets/projects/faxit/fax-without-a-machine.webp",
+    width: 1024,
+    height: 500,
+    alt: "Fax without a fax machine. A signed document with a check mark.",
   },
   proofPoints: [
     {
@@ -208,50 +224,50 @@ export const faxit: Project = {
       body: "Pay only for the pages you send.",
     },
     {
-      title: "Credits do not expire",
-      body: "Keep any unused balance for later.",
+      title: "Buy credits as needed",
+      body: "Purchased credits never expire.",
     },
     {
       title: "One account",
-      body: "iPhone, iPad, and Mac stay in step.",
+      body: "Access your faxes on Android, iPhone, iPad, and Mac.",
     },
   ],
   screenshots: [
     {
+      src: "/assets/projects/faxit/android-compose.webp",
+      width: 540,
+      height: 960,
+      alt: "Fax It for Android with a fax number, three pages, and an estimated cost of three credits",
+    },
+    {
       src: "/assets/projects/faxit/screenshot-1.webp",
       width: 442,
       height: 960,
-      alt: "Fax It compose screen with recipient, documents, cover page, page count, and credit balance",
+      alt: "Reviewing a three-page fax and its cost on iPhone",
     },
     {
-      src: "/assets/projects/faxit/screenshot-2.webp",
-      width: 442,
+      src: "/assets/projects/faxit/android-attach.webp",
+      width: 540,
       height: 960,
-      alt: "Fax It delivery detail showing confirmed delivery and a shareable receipt",
+      alt: "The Android Add Document menu with scanning, files, photos, and Dropbox",
     },
     {
       src: "/assets/projects/faxit/screenshot-3.webp",
       width: 442,
       height: 960,
-      alt: "Fax It number picker for choosing a dedicated US or Canadian fax number",
+      alt: "Choosing a dedicated US or Canadian fax number on iPhone",
     },
     {
-      src: "/assets/projects/faxit/screenshot-4.webp",
-      width: 442,
+      src: "/assets/projects/faxit/android-review.webp",
+      width: 540,
       height: 960,
-      alt: "Fax It page-credit options showing that no sending subscription is required",
+      alt: "Reviewing the recipient, page count, and estimated cost on Android",
     },
     {
-      src: "/assets/projects/faxit/screenshot-5.webp",
+      src: "/assets/projects/faxit/screenshot-2.webp",
       width: 442,
       height: 960,
-      alt: "Fax It showing one account and fax history across iPhone, iPad, and Mac",
-    },
-    {
-      src: "/assets/projects/faxit/screenshot-6.webp",
-      width: 442,
-      height: 960,
-      alt: "Fax It overview showing simple sending and receiving across Apple devices",
+      alt: "Delivery details on iPhone with a shareable receipt",
     },
   ],
   spotlight: {
@@ -275,16 +291,29 @@ export const faxit: Project = {
       label: "App Store",
       url: "https://apps.apple.com/us/app/fax-it-send-receive-fax/id1458261691",
       kind: "app-store",
+      primary: true,
     },
+    {
+      label: "Google Play",
+      url: "https://play.google.com/store/apps/details?id=technology.thirtyseven.fax",
+      kind: "google-play",
+      primary: true,
+    },
+  ],
+  resources: [
+    { label: "Fax from Android", url: "https://thefaxitapp.com/android/" },
+    { label: "Fax from Mac", url: "https://thefaxitapp.com/mac/" },
+    { label: "Compare credits and plans", url: "https://thefaxitapp.com/guides/prepaid-credits-vs-fax-number/" },
+    { label: "Delete your account", url: "https://thefaxitapp.com/delete-account/" },
   ],
   offer: {
     price: "0",
     description:
-      "Free download; sending uses page credits and receiving numbers require an optional plan",
+      "Free download. Sending uses credits or plan allowances. Receiving requires a paid plan and an active number.",
   },
-  operatingSystem: "iOS, iPadOS, macOS",
+  operatingSystem: "iOS, iPadOS, macOS, Android",
   cta: {
     heading: "Send the fax. Keep the rest simple.",
-    body: "Download Fax It for iPhone, iPad, and Mac. Pay by the page for sending, or add a number when you need to receive.",
+    body: "Download Fax It for Android, iPhone, iPad, and Mac. Pay by the page for sending, or add a number when you need to receive.",
   },
 };

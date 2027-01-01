@@ -12,6 +12,7 @@ const website = privacy.slice(
 describe("Fax It website analytics disclosures", () => {
   it("distinguishes script loading, consent storage, and analytics collection", () => {
     expect(website).toContain("PostHog and Google Analytics 4");
+    expect(website).toContain("App Store and Google Play listings");
     expect(website).toContain("wait until you accept or decline");
     expect(website).toContain("script may load before");
     expect(website).toContain("local storage, including when you decline");
@@ -45,6 +46,6 @@ describe("Fax It website analytics disclosures", () => {
     expect(company).not.toContain("thefaxitapp.com");
     const providers = privacy.slice(privacy.indexOf("<h2>Service Providers</h2>"));
     expect(providers.match(/thefaxitapp\.com/g)).toHaveLength(2);
-    expect(privacy).toContain("Effective date: December 8, 2026");
+    expect(privacy).toContain("Revised January 1, 2027. Effective upon publication.");
   });
 });

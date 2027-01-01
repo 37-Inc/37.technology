@@ -2,9 +2,7 @@
 
 import { useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { FaApple } from "react-icons/fa";
 import { FiArrowUpRight, FiCopy } from "react-icons/fi";
-import { faxit } from "@/data/projects/faxit";
 
 export function parseInvitation(query: Pick<URLSearchParams, "getAll">, staging = false) {
   const codes = query.getAll("code");
@@ -28,7 +26,7 @@ export function parseInvitation(query: Pick<URLSearchParams, "getAll">, staging 
 }
 
 const actionClass =
-  "inline-flex min-h-12 items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#174b9f]";
+  "inline-flex min-h-12 flex-auto items-center justify-center gap-2 rounded-lg px-2 py-3 sm:flex-none sm:px-5 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#174b9f]";
 
 export function InvitationClient({ staging = false }: { staging?: boolean }) {
   const query = useSearchParams();
@@ -45,7 +43,7 @@ export function InvitationClient({ staging = false }: { staging?: boolean }) {
   }
 
   return (
-    <section className="py-8" aria-label="Your invitation">
+    <section className="py-5" aria-label="Your invitation">
       {code ? (
         <>
           <p id="invitation-code-label" className="text-sm font-medium text-muted">
@@ -72,9 +70,9 @@ export function InvitationClient({ staging = false }: { staging?: boolean }) {
         </p>
       )}
 
-      <div className="mt-6 grid gap-3 sm:flex sm:flex-wrap">
+      <div className="mt-4 flex flex-wrap gap-2 empty:hidden">
         {appUrl ? (
-          <a href={appUrl} rel="noreferrer" className={`${actionClass} bg-[#246fe5] text-white hover:bg-[#174b9f]`}>
+          <a href={appUrl} rel="noreferrer" className={`${actionClass} bg-[#1958bb] text-white hover:bg-[#174b9f]`}>
             <FiArrowUpRight aria-hidden className="size-4 shrink-0" />
             {staging ? "Open Fax It (Staging)" : "Open Fax It"}
           </a>
@@ -85,12 +83,8 @@ export function InvitationClient({ staging = false }: { staging?: boolean }) {
             Copy Code
           </button>
         ) : null}
-        {!staging ? <a href={faxit.platforms[0].url} rel="noreferrer" className={`${actionClass} bg-ink text-surface hover:bg-[#3b3934]`}>
-          <FaApple aria-hidden className="size-4 shrink-0" />
-          App Store
-        </a> : null}
       </div>
-      <p role="status" aria-live="polite" className="mt-3 min-h-12 text-sm text-muted">
+      <p role="status" aria-live="polite" className="mt-3 text-sm text-muted empty:mt-0">
         {copyStatus.code === code ? copyStatus.message : ""}
       </p>
     </section>
